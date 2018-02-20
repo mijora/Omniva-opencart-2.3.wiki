@@ -26,3 +26,5 @@ Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų red
 * Jei modulis įdiegtas kartu su vqmod, jis turi cache aplanke ir jos kraunamos. Kad klausytumėte xml failų pasikeitimų, išsiųskite xml aplanką vėliausiai, arba redaguokite bet kuri xml kataloge esantį xml faila pridedant space/enter ir išsaugokite.Tai informuoja vqmod, jog failai pasikeite ir cache bus automatiskai perkrauti su naujiausiais parduotuvės duomenimis.
         
 **Iškilus klausimams rašykite elektroniniu paštu su jūsų svarstoma problema.**
+
+[PDF instrukcija](https://mijora.ams3.digitaloceanspaces.com/omniva-guide.pdf)
