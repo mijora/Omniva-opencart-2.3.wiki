@@ -29,3 +29,8 @@ Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų red
 **Iškilus klausimams rašykite elektroniniu paštu su jūsų svarstoma problema.**
 
 [PDF instrukcija](https://mijora.ams3.digitaloceanspaces.com/omniva-guide.pdf)
+
+[Išbandykite](http://opencart23.omniva.mijora.lt/admin/index.php)
+
+> omniva<br>
+> omniva2018
