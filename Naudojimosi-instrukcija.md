@@ -1,4 +1,4 @@
-[Naudojimosi Video](https://mijora.ams3.digitaloceanspaces.com/Opencart%202.3%20original.webm)
+[Naudojimosi Video](https://mijora.ams3.digitaloceanspaces.com/Opencart%202.3%202018.webm)
 
 * Pasirenkate prekę, užpildote duomenis, pasirenkate apmokėjimo būdą.
 * Prekės pristatymo būdo pasirinkimo metu spaudžiame ant Omnivos terminalo ir iš sąrašo renkamės kur prekė bus atsiimta.
