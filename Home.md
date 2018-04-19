@@ -4,8 +4,9 @@ Welcome to the Omniva-opencart-2.3 wiki!
 
 [Parsisiųsti naudojimosi instrukciją (PDF)](https://mijora.ams3.digitaloceanspaces.com/OPENCART%202.3%20instrukcija.pdf)
 
+[Naudojimosi Video](https://mijora.ams3.digitaloceanspaces.com/Opencart%202.3%202018.webm)
 
-
+_Demo_<br>
 http://opencart23.omniva.mijora.lt/admin/index.php
 
 > omniva<br>
